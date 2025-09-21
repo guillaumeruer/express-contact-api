@@ -38,7 +38,7 @@ const errorHandler = (err, req, res, next) => {
             });
             break;
         default:
-            console.log("No error", statusCode);
+            console.log("No error", statusCode, err);
             break;
     }
 };
